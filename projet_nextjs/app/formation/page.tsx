@@ -10,7 +10,7 @@ export default function page(){
                     Plan de Formations
                 </CardTitle>
                 <CardContent className="flex flex-col gap-4">
-                    <Link className="text-indigo-500 underline" href="/formation/module1">
+                    <Link className="text-indigo-500 underline" href="/formation/Module1">
                         Fondamentale 
                     </Link>
                     <Link className="text-indigo-500 underline" href="/formation/module2">
