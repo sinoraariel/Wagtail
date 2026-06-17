@@ -1,0 +1,25 @@
+{% load wagtailimages_tags %}
+{% load wagtailcore_tags %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ page.title }}</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        img { width: 200px; height:200px; border-radius: 8px; margin-bottom: 20px; }
+        a { color: #1a7a4a; }
+    </style>
+</head>
+<body>
+    <a href="{{ page.get_parent.url }}">← Retour au blog</a>
+
+    <h1>{{ page.title }}</h1>
+    <p><small>Publié le {{ page.date }}</small></p>
+
+    {% if page.image %}
+        {% image page.image width-800 %}
+    {% endif %}
+
+    <div>{{ page.corps | richtext }}</div>
+</body>
+</html>
